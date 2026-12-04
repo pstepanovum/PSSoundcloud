@@ -27,7 +27,8 @@
             @"header": @"Prompts",
             @"rows": @[
                 [PSISetting switchCellWithTitle:@"Hide rating prompts" subtitle:@"No \"Enjoying SoundCloud?\" or rate-the-app popups" defaultsKey:@"hide_rating_prompts"],
-                [PSISetting switchCellWithTitle:@"Hide tracking prompt" subtitle:@"Answers iOS's \"Allow tracking?\" prompt with Ask App Not to Track, without showing it" defaultsKey:@"hide_tracking_prompt"]
+                [PSISetting switchCellWithTitle:@"Hide tracking prompt" subtitle:@"Answers iOS's \"Allow tracking?\" prompt with Ask App Not to Track, without showing it" defaultsKey:@"hide_tracking_prompt"],
+                [PSISetting switchCellWithTitle:@"Hide update prompt" subtitle:@"Suppresses the blocking \"Update required\" alert so an older build keeps working" defaultsKey:@"hide_update_prompt"]
             ]
         },
         @{
